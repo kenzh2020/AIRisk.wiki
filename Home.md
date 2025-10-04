@@ -1,1 +1,1 @@
-AI risk management and Automation
+AI risk governance and Automation
