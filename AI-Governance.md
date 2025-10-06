@@ -17,5 +17,7 @@
 * AI service card for transparency and sustainability
 * Model evaluation metric
    * Benchmark
-   * GLUE (general language under
+   * GLUE (general language understanding evaluation)
+   * ROUGE (recall-oriented understudy for gist evaluation)
+   * BLUE
  
