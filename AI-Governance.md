@@ -15,4 +15,6 @@
 * Using model card to monitoring
 * Augmented content with human checking
 * AI service card for transparency and sustainability
+* Model evaluation metric
+   * Benchmark
  
