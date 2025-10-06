@@ -19,5 +19,6 @@
    * Benchmark
    * GLUE (general language understanding evaluation)
    * ROUGE (recall-oriented understudy for gist evaluation)
-   * BLUE
+   * BLUE (evaluate quality of translation)
+   * BERTScore (computes the cosine similarity between the contextual embedding of words in candidate and reference text) 
  
