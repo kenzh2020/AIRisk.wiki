@@ -17,4 +17,5 @@
 * AI service card for transparency and sustainability
 * Model evaluation metric
    * Benchmark
+   * GLUE (general language under
  
