@@ -9,7 +9,15 @@
    6. Define third-party/vendor controls: Risk assessment of AI tools sourced externally.
 
 **AI compliance development:**
-   1. AI system development, deployment, and integration responsible AI framework
+   1. AI system development, deployment, and integrating responsible AI framework
    2. effective risk management under enterprise risk management framework
    3. internal audit for AI models
 
+**AI automation:**
+   1. AI-powered scalable and secure agents to automate processes
+   2. Agents in business:
+       * Automate model documentation generation (risk reports, validation templates).
+       * Continuously monitor model performance and drift.
+       * Compliance check
+       * Business operations: invoice processing, HR onboarding, reporting.
+       * IT & DevOps: software deployment, anomaly detection, auto-healing.
