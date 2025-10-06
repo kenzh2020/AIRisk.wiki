@@ -1,4 +1,5 @@
 **Dimension of responsible AI**
+
 * Fairness, explainability, transparency, veracity and robustness
 * Privacy and security
 * Regulatory compliance
@@ -6,3 +7,12 @@
 * Dataset balancing
 * Dataset inclusive
 * Data curation
+
+**Gen AI model evaluation**
+
+* Safeguard: custom guardrail, block undesirable topic, filter harmful content, protect privacy
+* Bias detection: use AWS Clarity to detect and resolve bias
+* Using model card to monitoring
+* Augmented content with human checking
+* AI service card for transparency and sustainability
+ 
